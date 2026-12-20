@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "dlq": {
+      "command": "python",
+      "args": ["-m", "dlq_mcp.server"],
+      "env": {
+        "DLQ_MCP_BASE_URL": "${DLQ_MCP_BASE_URL:-http://127.0.0.1:8080}",
+        "DLQ_MCP_VIEWER_TOKEN": "${DLQ_MCP_VIEWER_TOKEN}"
+      }
+    }
+  }
+}
